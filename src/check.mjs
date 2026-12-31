@@ -11,7 +11,7 @@ import {
 } from './extract.mjs';
 import { buildVerdict } from './verdict.mjs';
 
-export const ENGINE_VERSION = '1.1.0';
+export const ENGINE_VERSION = '1.2.0';
 
 function normalizeUrl(input) {
   const raw = String(input || '').trim();

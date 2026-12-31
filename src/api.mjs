@@ -2,6 +2,7 @@
 // functions, so both run the identical code path.
 
 import { check, checkMany, ENGINE_VERSION } from './check.mjs';
+import { buildFeed } from './feed.mjs';
 import { saveResult, recentResults, storageMode } from './store.mjs';
 
 // A serverless function has a wall clock. Keep each check well inside it.
@@ -54,6 +55,22 @@ export async function apiCheckPost(body) {
 
 export async function apiRecent() {
   return { status: 200, body: { mode: storageMode(), rows: recentResults() } };
+}
+
+export async function apiFeed(params) {
+  try {
+    const body = await buildFeed({
+      role: params.get('role') || 'all',
+      q: params.get('q') || '',
+      days: params.get('days') || 14,
+      pay: params.get('pay') || 'paid',
+      dead: params.get('dead') || '1',
+      limit: params.get('limit') || 60,
+    });
+    return { status: 200, body };
+  } catch (err) {
+    return { status: 500, body: { error: String((err && err.message) || err) } };
+  }
 }
 
 export function apiHealth() {

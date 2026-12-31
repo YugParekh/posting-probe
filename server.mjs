@@ -9,7 +9,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { apiCheckGet, apiCheckPost, apiRecent, apiHealth } from './src/api.mjs';
+import { apiCheckGet, apiCheckPost, apiRecent, apiHealth, apiFeed } from './src/api.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC = path.join(here, 'public');
@@ -101,6 +101,11 @@ const server = http.createServer(async (req, res) => {
       return json(res, 400, { error: 'bad json' });
     }
     const out = await apiCheckPost(body);
+    return json(res, out.status, out.body);
+  }
+
+  if (p === '/api/feed') {
+    const out = await apiFeed(url.searchParams);
     return json(res, out.status, out.body);
   }
 

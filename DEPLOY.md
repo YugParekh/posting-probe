@@ -1,7 +1,8 @@
 # Deploy
 
-One Vercel project, one link. The audit is static at `/`, the checker is a page at
-`/check/` talking to two small functions at `/api/check` and `/api/recent`.
+One Vercel project, one link. The audit is static at `/`, the browse feed at `/feed/`
+and the checker at `/check/`, all talking to four small functions: `/api/feed`,
+`/api/check`, `/api/recent`, `/api/health`.
 
 Everything below is copy-paste. Nothing here has been run yet — no account was
 created and nothing was pushed.
@@ -54,9 +55,10 @@ dashboard's bundle is served straight from the edge.
 Open these three in order:
 
 - `https://<your-app>.vercel.app/` — the audit dashboard, dark, with the charts.
+- `https://<your-app>.vercel.app/feed/` — the browse feed, with live listings.
 - `https://<your-app>.vercel.app/check/` — the checker, light, with the paste box.
 - `https://<your-app>.vercel.app/api/health` — should return
-  `{"ok":true,"engine":"1.1.0","storage":"memory","batchMax":5}`.
+  `{"ok":true,"engine":"1.2.0","storage":"memory","batchMax":5}`.
 
 Then paste a real link into the checker. A live Internshala posting should come back
 `APPLY` or `CAUTION` in a couple of seconds.

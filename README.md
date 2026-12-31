@@ -10,6 +10,10 @@ the date label hides it.
 posting, get a verdict in about a second — real age, whether it is still open,
 whether it pays, and the red flags.
 
+**Browse** (at `/feed/`) is for arriving without a link: live internship listings
+pulled from the boards themselves, filtered to recent, paid, still-listed roles, each
+row one tap from the full check.
+
 One repo, one deploy, one link.
 
 ---
@@ -64,6 +68,32 @@ label understates the age by 1,275 days.
 
 A Naukri posting from **9 Jul 2019** — seven and a half years old — displays
 **"Posted: 3+ weeks ago"**. Same story, same verdict path.
+
+## Browse
+
+`/feed/` reads the boards' own listing records on every request — no scraping of card
+text for dates, no stored snapshot:
+
+| source | what is read | the date it gives |
+| --- | --- | --- |
+| Internshala | listing pages, keyword search, all roles | the posting id encodes the posting date |
+| Greenhouse | Stripe, Databricks, Figma, Airbnb, Groww boards, filtered to intern titles | `first_published` |
+| Ashby | Ramp, Notion, OpenAI boards, filtered to intern titles | `publishedAt` |
+
+Each row is scored from the record alone — freshness, whether pay is stated, whether
+the title is an internship, and whether the source is the company's own board. Sorting
+is that score, then age. **No posting is deep-checked in the feed**: that is fifty
+fetches for one screen. The full check runs when a row is opened, and it opens the
+same verdict card the checker produces.
+
+Filters, strict by default: paid only, posted within 14 days, dead hidden. Pay is the
+honest sticking point — only Internshala states a stipend on the listing, and company
+boards usually do not, so with "paid only" on those rows are **counted and hidden, not
+guessed at**: the count sits above the list and one click brings them back.
+
+Not in the feed, and why: Naukri (pages arrive as a JavaScript shell, postings load
+afterwards), LinkedIn (HTTP 429 to a plain request), Wellfound (internship search needs
+a login). None are approximated.
 
 ## Method
 
@@ -121,14 +151,18 @@ Deploy: see **[DEPLOY.md](DEPLOY.md)**.
 public/index.html        the audit page: the shell around the built dashboard
 public/assets/           the audit's built Vite bundle (unchanged)
 public/check/            the checker page
+public/feed/             the browse feed
 public/style.css         the frame both pages share
 server.mjs               local server: static + JSON API
 api/check.js             the same API as a serverless function
+api/feed.js
+api/health.js
 api/recent.js
 src/check.mjs            the pipeline: fetch → read → cross-check → judge
 src/extract.mjs          JSON-LD, labels, dates, pay, closed banners, contacts
 src/platforms.mjs        platform detection, board APIs, id-encoded dates
 src/verdict.mjs          flags and the verdict
+src/feed.mjs             the browse feed: sources, scoring, filters
 src/api.mjs              shared request handlers
 src/store.mjs            disk on a laptop, per-instance memory on serverless
 cli.mjs                  terminal front end

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Browse — Posting Probe</title>
+<meta name="description" content="Live internship listings pulled from the boards themselves, filtered to the ones still worth your evening." />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="/">
+    <span class="mark">◧</span>
+    <span class="brand-name">POSTING&nbsp;PROBE</span>
+    <span class="brand-ver">v1.2</span>
+  </a>
+  <nav class="nav">
+    <a class="nav-link" href="/">The audit</a>
+    <a class="nav-link active" href="/feed/">Browse</a>
+    <a class="nav-link" href="/check/">Check a link</a>
+  </nav>
+  <div class="topbar-right">
+    <span class="pp-mono dim">live from the boards · nothing invented</span>
+  </div>
+</header>
+
+<main>
+  <section class="pp-hero feed-hero">
+    <h1>Internships worth your evening</h1>
+    <p class="pp-lede">Pulled live from the boards' own listing records and filtered to what a student should actually see: recent, paid, still listed. Pick a role or type a keyword. Tap any row to run the full check on that posting.</p>
+
+    <form id="feed-form" class="probe" autocomplete="off">
+      <input id="q" type="text" spellcheck="false" placeholder="keyword — backend, design, finance, content…" aria-label="Keyword" />
+      <button type="submit">SEARCH</button>
+    </form>
+
+    <div class="filters">
+      <div class="roles" id="roles">
+        <button class="chip role active" data-role="all">All</button>
+        <button class="chip role" data-role="software">Software</button>
+        <button class="chip role" data-role="data">Data</button>
+        <button class="chip role" data-role="design">Design</button>
+        <button class="chip role" data-role="marketing">Marketing</button>
+        <button class="chip role" data-role="content">Content</button>
+        <button class="chip role" data-role="finance">Finance</button>
+        <button class="chip role" data-role="hr">HR</button>
+        <button class="chip role" data-role="operations">Operations</button>
+        <button class="chip role" data-role="product">Product</button>
+      </div>
+      <div class="selects">
+        <label class="pp-mono">POSTED
+          <select id="days">
+            <option value="7">within 7 days</option>
+            <option value="14" selected>within 14 days</option>
+            <option value="30">within 30 days</option>
+            <option value="90">within 90 days</option>
+          </select>
+        </label>
+        <label class="pp-mono">PAY
+          <select id="pay">
+            <option value="paid" selected>paid only</option>
+            <option value="nounpaid">exclude unpaid</option>
+            <option value="any">any</option>
+          </select>
+        </label>
+        <label class="pp-mono check">
+          <input type="checkbox" id="dead" checked /> hide dead
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section class="feed-meta" id="meta"></section>
+  <section id="feed" class="feed"></section>
+
+  <section class="limits">
+    <div class="limits-head"><span class="pp-mono label">WHERE THIS COMES FROM, AND WHERE IT DOES NOT</span></div>
+    <ul>
+      <li><strong>Read live:</strong> Internshala listing pages (keyword search), and the job boards of Stripe, Databricks, Figma, Airbnb, Groww (Greenhouse) and Ramp, Notion, OpenAI (Ashby). Age comes from each board's own record — Internshala's posting id encodes the date, Greenhouse publishes <code>first_published</code>, Ashby publishes <code>publishedAt</code>.</li>
+      <li><strong>Not read:</strong> Naukri, because its pages arrive as a JavaScript shell and the postings are loaded afterwards; LinkedIn, which answers HTTP 429 to a plain request; Wellfound, whose internship search needs a login. None of them are approximated here.</li>
+      <li><strong>Pay:</strong> only Internshala states a stipend on the listing. Company boards rarely do, so with "paid only" on, those rows are counted and hidden rather than guessed at — the count is shown above the list and one click brings them back.</li>
+      <li><strong>Liveness:</strong> a row means the board still lists the posting. That is not the same as "still accepting" — the full check on the row confirms it, and it is the only thing that can.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="pp-mono dim">Scores are computed from the board's record alone: freshness, whether pay is stated, whether the title is an internship, and whether the source is the company's own board. <a href="/check/">Have a link already? Check it →</a></span>
+</footer>
+
+<script src="/feed/app.js"></script>
+</body>
+</html>
