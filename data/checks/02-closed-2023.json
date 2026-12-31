@@ -1,0 +1,155 @@
+{
+  "url": "https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371",
+  "finalUrl": "https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371",
+  "checkedAt": "2026-12-31T10:22:26.859Z",
+  "engine": "1.0.0",
+  "platform": "internshala",
+  "verdict": "SKIP",
+  "headline": "Dead. Applications are closed; the apply-by date was 27 Jun' 23.",
+  "score": 0,
+  "flags": [
+    {
+      "code": "closed",
+      "severity": "blocker",
+      "label": "Applications are closed",
+      "detail": "page states \"Applications are closed\""
+    },
+    {
+      "code": "deadline_passed",
+      "severity": "blocker",
+      "label": "Apply-by date passed",
+      "detail": "the page says \"APPLY BY 27 Jun' 23\", which was 1283 days ago"
+    },
+    {
+      "code": "ancient",
+      "severity": "warning",
+      "label": "1296 days old",
+      "detail": "posted 2023-06-13, over a year ago"
+    },
+    {
+      "code": "label_understates",
+      "severity": "warning",
+      "label": "Label understates the age",
+      "detail": "the page shows \"Posted 3 weeks ago\" but the posting's own record says 1296 days"
+    },
+    {
+      "code": "date_conflict",
+      "severity": "warning",
+      "label": "Two dates disagree",
+      "detail": "the page says \"Posted 3 weeks ago\" but its own record (posting id 1686658371 encodes 2023-06-13) points to 2023-06-13"
+    },
+    {
+      "code": "badge_contradiction",
+      "severity": "info",
+      "label": "Page contradicts itself",
+      "detail": "it still carries the \"Actively hiring\" badge while saying applications are closed"
+    },
+    {
+      "code": "crowded",
+      "severity": "info",
+      "label": "932 applicants",
+      "detail": "a very large applicant count for one posting"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 542ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "fail",
+      "detail": "page states \"Applications are closed\""
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "posting id 1686658371 encodes 2023-06-13"
+    },
+    {
+      "name": "Pay stated",
+      "status": "pass",
+      "detail": "₹1,000–2,000/month (page pay block)"
+    },
+    {
+      "name": "Apply route",
+      "status": "warn",
+      "detail": "no apply control found in the page"
+    }
+  ],
+  "facts": {
+    "url": "https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371",
+    "finalUrl": "https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371",
+    "platform": "internshala",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:26.859Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371",
+      "requestedUrl": "https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371",
+      "redirects": [],
+      "ms": 542,
+      "bytes": 181997,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "C++ Development (QT Creator) Work From Home Part Time Internship at IIT Bombay",
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": "2023-06-13T12:12:51.000Z",
+      "source": "posting id 1686658371 encodes 2023-06-13",
+      "kind": "url id",
+      "precise": true
+    },
+    "ageDays": 1296,
+    "label": {
+      "raw": "Posted 3 weeks ago",
+      "days": 21,
+      "saturated": false
+    },
+    "deadline": {
+      "raw": "APPLY BY 27 Jun' 23",
+      "date": "2023-06-27",
+      "passed": true,
+      "daysPast": 1283
+    },
+    "accepting": {
+      "state": "closed",
+      "evidence": "page states \"Applications are closed\""
+    },
+    "pay": {
+      "kind": "amount",
+      "amount": "₹1,000–2,000/month",
+      "raw": "₹1,000–2,000/month",
+      "evidence": "pay block: \"Stipend | ₹ 1,000-2,000 /month | APPLY BY\"",
+      "source": "page pay block"
+    },
+    "apply": {
+      "found": false,
+      "evidence": "no apply control found in the page"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": 932,
+      "openings": 3,
+      "badge": "Actively hiring",
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": null,
+    "dateConflict": "the page says \"Posted 3 weeks ago\" but its own record (posting id 1686658371 encodes 2023-06-13) points to 2023-06-13",
+    "extraFlags": []
+  }
+}

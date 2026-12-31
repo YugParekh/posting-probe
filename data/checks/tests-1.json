@@ -1,0 +1,112 @@
+{
+  "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497",
+  "finalUrl": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497",
+  "checkedAt": "2026-12-31T10:22:49.583Z",
+  "engine": "1.0.0",
+  "platform": "internshala",
+  "verdict": "APPLY",
+  "headline": "Live and open — 3 days old, ₹8,000–15,000 / month stated, still accepting applications.",
+  "score": 100,
+  "flags": [],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 536ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "pass",
+      "detail": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "structured data datePosted 2026-12-28"
+    },
+    {
+      "name": "Pay stated",
+      "status": "pass",
+      "detail": "₹8,000–15,000 / month (json-ld baseSalary)"
+    },
+    {
+      "name": "Apply route",
+      "status": "pass",
+      "detail": "structured data marks the posting as directly applyable (directApply: true)"
+    }
+  ],
+  "facts": {
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497",
+    "finalUrl": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497",
+    "platform": "internshala",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:49.583Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497",
+      "requestedUrl": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497",
+      "redirects": [],
+      "ms": 536,
+      "bytes": 197978,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Business Development (Sales) - Internship",
+    "company": "Beeyond Tech",
+    "location": null,
+    "posted": {
+      "at": "2026-12-28T00:00:00.000Z",
+      "source": "structured data datePosted 2026-12-28",
+      "kind": "structured data",
+      "precise": true
+    },
+    "ageDays": 3,
+    "label": {
+      "raw": "Posted 3 days ago",
+      "days": 3,
+      "saturated": false
+    },
+    "deadline": {
+      "raw": "APPLY BY 27 Jan' 27",
+      "date": "2027-01-27",
+      "passed": false,
+      "daysPast": 0
+    },
+    "accepting": {
+      "state": "open",
+      "evidence": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    "pay": {
+      "kind": "amount",
+      "amount": "₹8,000–15,000 / month",
+      "raw": "₹8,000–15,000",
+      "evidence": "structured data baseSalary: {\"@type\":\"MonetaryAmount\",\"currency\":\"INR\",\"value\":{\"@type\":\"QuantitativeValue\",\"minValue\":8000,\"maxValue\":15000,\"unitText\":\"MONTH\"}}",
+      "source": "json-ld baseSalary"
+    },
+    "apply": {
+      "found": true,
+      "evidence": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": 96,
+      "openings": 2,
+      "badge": "Actively hiring",
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": null,
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

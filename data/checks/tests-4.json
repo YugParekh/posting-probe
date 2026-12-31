@@ -1,0 +1,116 @@
+{
+  "url": "https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810",
+  "finalUrl": "https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810",
+  "checkedAt": "2026-12-31T10:22:51.173Z",
+  "engine": "1.0.0",
+  "platform": "internshala",
+  "verdict": "SKIP",
+  "headline": "Dead. The link returns HTTP 404 — no posting behind it.",
+  "score": 18,
+  "flags": [
+    {
+      "code": "http_error",
+      "severity": "blocker",
+      "label": "Link returns HTTP 404",
+      "detail": "the server answered 404 for https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810"
+    },
+    {
+      "code": "ancient",
+      "severity": "warning",
+      "label": "1247 days old",
+      "detail": "posted 2023-08-02, over a year ago"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "fail",
+      "detail": "HTTP 404 in 840ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "unknown",
+      "detail": "no closed banner and no apply control found"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "posting id 1690952810 encodes 2023-08-02"
+    },
+    {
+      "name": "Pay stated",
+      "status": "warn",
+      "detail": "no pay information found"
+    },
+    {
+      "name": "Apply route",
+      "status": "warn",
+      "detail": "no apply control found in the page"
+    }
+  ],
+  "facts": {
+    "url": "https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810",
+    "finalUrl": "https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810",
+    "platform": "internshala",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:51.173Z",
+    "http": {
+      "ok": true,
+      "status": 404,
+      "finalUrl": "https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810",
+      "requestedUrl": "https://internshala.com/internship/detail/flutter-and-web-development-work-from-home-job-internship-at-zara-international-recruitmemt1690952810",
+      "redirects": [],
+      "ms": 840,
+      "bytes": 41454,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Internshala",
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": "2023-08-02T05:06:50.000Z",
+      "source": "posting id 1690952810 encodes 2023-08-02",
+      "kind": "url id",
+      "precise": true
+    },
+    "ageDays": 1247,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "unknown",
+      "evidence": "no closed banner and no apply control found"
+    },
+    "pay": {
+      "kind": "none",
+      "amount": null,
+      "raw": null,
+      "evidence": null,
+      "source": null
+    },
+    "apply": {
+      "found": false,
+      "evidence": "no apply control found in the page"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": null,
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

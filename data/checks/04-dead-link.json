@@ -1,0 +1,121 @@
+{
+  "url": "https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000",
+  "finalUrl": "https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000",
+  "checkedAt": "2026-12-31T10:22:27.464Z",
+  "engine": "1.0.0",
+  "platform": "lever",
+  "verdict": "SKIP",
+  "headline": "Dead. The link returns HTTP 404 — no posting behind it.",
+  "score": 0,
+  "flags": [
+    {
+      "code": "http_error",
+      "severity": "blocker",
+      "label": "Link returns HTTP 404",
+      "detail": "the server answered 404 for https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "code": "removed_from_board",
+      "severity": "blocker",
+      "label": "Removed from the board",
+      "detail": "the board's own record for this posting returns \"not found\""
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "fail",
+      "detail": "HTTP 404 in 141ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "unknown",
+      "detail": "no closed banner and no apply control found"
+    },
+    {
+      "name": "Posting date",
+      "status": "unknown",
+      "detail": "no date on the page and none published by the board"
+    },
+    {
+      "name": "Pay stated",
+      "status": "warn",
+      "detail": "no pay information found"
+    },
+    {
+      "name": "Apply route",
+      "status": "warn",
+      "detail": "no apply control found in the page"
+    }
+  ],
+  "facts": {
+    "url": "https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000",
+    "finalUrl": "https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000",
+    "platform": "lever",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:27.464Z",
+    "http": {
+      "ok": true,
+      "status": 404,
+      "finalUrl": "https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000",
+      "requestedUrl": "https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000",
+      "redirects": [],
+      "ms": 141,
+      "bytes": 297429,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": null,
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": null,
+      "source": null,
+      "sourceKind": null,
+      "precise": false
+    },
+    "ageDays": null,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "unknown",
+      "evidence": "no closed banner and no apply control found"
+    },
+    "pay": {
+      "kind": "none",
+      "amount": null,
+      "raw": null,
+      "evidence": null,
+      "source": null
+    },
+    "apply": {
+      "found": false,
+      "evidence": "no apply control found in the page"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": {
+      "reachable": true,
+      "exists": false,
+      "status": 404,
+      "source": "lever posting API"
+    },
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

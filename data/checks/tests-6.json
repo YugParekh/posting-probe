@@ -1,0 +1,156 @@
+{
+  "url": "https://boards.greenhouse.io/stripe/jobs/9999999",
+  "finalUrl": "https://stripe.com/careers/search",
+  "checkedAt": "2026-12-31T10:22:52.508Z",
+  "engine": "1.0.0",
+  "platform": "greenhouse",
+  "verdict": "SKIP",
+  "headline": "Dead. The posting is gone; the link now lands on a listing page.",
+  "score": 0,
+  "flags": [
+    {
+      "code": "redirected_away",
+      "severity": "blocker",
+      "label": "Posting is gone",
+      "detail": "the link redirected to https://stripe.com/careers/search, a listing page rather than the posting"
+    },
+    {
+      "code": "removed_from_board",
+      "severity": "blocker",
+      "label": "Removed from the board",
+      "detail": "the board's own record for this posting returns \"not found\""
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 333ms, 5 redirect(s)"
+    },
+    {
+      "name": "Still accepting",
+      "status": "unknown",
+      "detail": "no closed banner and no apply control found"
+    },
+    {
+      "name": "Posting date",
+      "status": "unknown",
+      "detail": "no date on the page and none published by the board"
+    },
+    {
+      "name": "Pay stated",
+      "status": "warn",
+      "detail": "no pay information found"
+    },
+    {
+      "name": "Apply route",
+      "status": "warn",
+      "detail": "no apply control found in the page"
+    }
+  ],
+  "facts": {
+    "url": "https://boards.greenhouse.io/stripe/jobs/9999999",
+    "finalUrl": "https://stripe.com/careers/search",
+    "platform": "greenhouse",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:52.508Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://stripe.com/careers/search",
+      "requestedUrl": "https://boards.greenhouse.io/stripe/jobs/9999999",
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://boards.greenhouse.io/stripe/jobs/9999999",
+          "to": "https://job-boards.greenhouse.io/stripe/jobs/9999999"
+        },
+        {
+          "status": 302,
+          "from": "https://job-boards.greenhouse.io/stripe/jobs/9999999",
+          "to": "https://job-boards.greenhouse.io/stripe?error=true"
+        },
+        {
+          "status": 302,
+          "from": "https://job-boards.greenhouse.io/stripe?error=true",
+          "to": "https://stripe.com/jobs/search"
+        },
+        {
+          "status": 307,
+          "from": "https://stripe.com/jobs/search",
+          "to": "https://stripe.com/careers/search/redirect"
+        },
+        {
+          "status": 307,
+          "from": "https://stripe.com/careers/search/redirect",
+          "to": "https://stripe.com/careers/search"
+        }
+      ],
+      "ms": 333,
+      "bytes": 129563,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": true
+    },
+    "title": "Stripe Careers | Open Roles",
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": null,
+      "source": null,
+      "sourceKind": null,
+      "precise": false
+    },
+    "ageDays": null,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "unknown",
+      "evidence": "no closed banner and no apply control found"
+    },
+    "pay": {
+      "kind": "none",
+      "amount": null,
+      "raw": null,
+      "evidence": null,
+      "source": null
+    },
+    "apply": {
+      "found": false,
+      "evidence": "no apply control found in the page"
+    },
+    "contacts": [
+      {
+        "address": "accommodations@stripe.com",
+        "personal": false
+      },
+      {
+        "address": "candidatefeedback-applications@stripe.com",
+        "personal": false
+      }
+    ],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": {
+      "reachable": true,
+      "exists": false,
+      "status": 404,
+      "source": "greenhouse board API"
+    },
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

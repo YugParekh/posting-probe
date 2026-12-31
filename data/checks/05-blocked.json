@@ -1,0 +1,110 @@
+{
+  "url": "https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468",
+  "finalUrl": "https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468",
+  "checkedAt": "2026-12-31T10:22:28.071Z",
+  "engine": "1.0.0",
+  "platform": "linkedin",
+  "verdict": "SKIP",
+  "headline": "Dead. The link returns HTTP 404 — no posting behind it.",
+  "score": 40,
+  "flags": [
+    {
+      "code": "http_error",
+      "severity": "blocker",
+      "label": "Link returns HTTP 404",
+      "detail": "the server answered 404 for https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "fail",
+      "detail": "HTTP 404 in 131ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "unknown",
+      "detail": "no closed banner and no apply control found"
+    },
+    {
+      "name": "Posting date",
+      "status": "unknown",
+      "detail": "no date on the page and none published by the board"
+    },
+    {
+      "name": "Pay stated",
+      "status": "warn",
+      "detail": "no pay information found"
+    },
+    {
+      "name": "Apply route",
+      "status": "warn",
+      "detail": "no apply control found in the page"
+    }
+  ],
+  "facts": {
+    "url": "https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468",
+    "finalUrl": "https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468",
+    "platform": "linkedin",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:28.071Z",
+    "http": {
+      "ok": true,
+      "status": 404,
+      "finalUrl": "https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468",
+      "requestedUrl": "https://in.linkedin.com/jobs/view/ai-ml-intern-at-acciojob-4234163468",
+      "redirects": [],
+      "ms": 131,
+      "bytes": 317696,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": null,
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": null,
+      "source": null,
+      "sourceKind": null,
+      "precise": false
+    },
+    "ageDays": null,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "unknown",
+      "evidence": "no closed banner and no apply control found"
+    },
+    "pay": {
+      "kind": "none",
+      "amount": null,
+      "raw": null,
+      "evidence": null,
+      "source": null
+    },
+    "apply": {
+      "found": false,
+      "evidence": "no apply control found in the page"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": null,
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

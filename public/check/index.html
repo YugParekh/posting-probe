@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Is it still hiring? — Posting Probe</title>
+<meta name="description" content="Paste an internship link and get the truth about the posting: real age, whether it is still open, whether it pays, and the red flags." />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="/">
+    <span class="mark">◧</span>
+    <span class="brand-name">POSTING&nbsp;PROBE</span>
+    <span class="brand-ver">v1.1</span>
+  </a>
+  <nav class="nav">
+    <a class="nav-link" href="/">The audit</a>
+    <a class="nav-link active" href="/check/">Check a link</a>
+  </nav>
+  <div class="topbar-right">
+    <span class="pp-mono dim">engine 1.1.0 · reads the page, not the label</span>
+  </div>
+</header>
+
+<main>
+  <section class="pp-hero">
+    <h1>Is it still hiring?</h1>
+    <p class="pp-lede">Paste an internship link. Get the truth about the posting: how old it really is, whether it is still open, whether it pays, and what a student should know before spending twenty minutes on it.</p>
+
+    <form id="check-form" class="probe" autocomplete="off">
+      <input id="url-input" type="text" spellcheck="false" placeholder="paste a posting link — internshala, greenhouse, lever, ashby, wellfound, naukri" aria-label="Posting link" />
+      <button id="check-btn" type="submit">CHECK</button>
+    </form>
+
+    <div class="samples" id="samples">
+      <span class="pp-mono dim">try:</span>
+      <button class="chip" data-url="https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beeyond-tech1798443497">fresh listing</button>
+      <button class="chip" data-url="https://internshala.com/internship/detail/c-development-qt-creator-work-from-home-job-internship-at-iit-bombay1686658371">closed in 2023</button>
+      <button class="chip" data-url="https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff">live since 2021</button>
+      <button class="chip" data-url="https://jobs.lever.co/cred/00000000-0000-0000-0000-000000000000">dead link</button>
+    </div>
+  </section>
+
+  <section id="result" class="result hidden" aria-live="polite"></section>
+
+  <section id="batch" class="batch hidden">
+    <div class="batch-head">
+      <span class="pp-mono label">BATCH</span>
+      <span class="dim">one link per line — the verdict table for a saved list</span>
+      <button id="batch-close" class="ghost">close</button>
+    </div>
+    <textarea id="batch-input" spellcheck="false" placeholder="paste up to 20 links, one per line"></textarea>
+    <button id="batch-run" class="secondary">CHECK ALL</button>
+    <div id="batch-out"></div>
+  </section>
+
+  <section class="recent">
+    <div class="recent-head">
+      <span class="pp-mono label">RECENT</span>
+      <span class="dim">checks this tool has run on this machine</span>
+      <button id="batch-toggle" class="ghost">check a list</button>
+    </div>
+    <div id="recent-list" class="recent-list"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="pp-mono dim">Every verdict is built from what the page and the board's own record say at the moment you check. Nothing is estimated. Where the page cannot be read, the tool says so instead of guessing. <a href="/">The audit behind it →</a></span>
+</footer>
+
+<script src="/check/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "stillhiring",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paste an internship link, get a straight verdict on the posting.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

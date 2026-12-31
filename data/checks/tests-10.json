@@ -1,0 +1,121 @@
+{
+  "url": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+  "finalUrl": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+  "checkedAt": "2026-12-31T10:22:57.017Z",
+  "engine": "1.0.0",
+  "platform": "ashby",
+  "verdict": "CAUTION",
+  "headline": "Live, but 518 days old — posted 2025-07-31, over a year ago.",
+  "score": 78,
+  "flags": [
+    {
+      "code": "ancient",
+      "severity": "warning",
+      "label": "518 days old",
+      "detail": "posted 2025-07-31, over a year ago"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 228ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "pass",
+      "detail": "the board still serves this posting (ashby job board API)"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "structured data datePosted 2025-07-31"
+    },
+    {
+      "name": "Pay stated",
+      "status": "pass",
+      "detail": "$189,000–330,000 / year (json-ld baseSalary)"
+    },
+    {
+      "name": "Apply route",
+      "status": "pass",
+      "detail": "structured data marks the posting as directly applyable (directApply: true)"
+    }
+  ],
+  "facts": {
+    "url": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+    "finalUrl": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+    "platform": "ashby",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:57.017Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+      "requestedUrl": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+      "redirects": [],
+      "ms": 228,
+      "bytes": 44978,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Software Engineer, iOS",
+    "company": "Ramp",
+    "location": "New York, NY (HQ)",
+    "posted": {
+      "at": "2025-07-31T00:00:00.000Z",
+      "source": "structured data datePosted 2025-07-31",
+      "kind": "structured data",
+      "precise": true
+    },
+    "ageDays": 518,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "open",
+      "evidence": "the board still serves this posting (ashby job board API)"
+    },
+    "pay": {
+      "kind": "amount",
+      "amount": "$189,000–330,000 / year",
+      "raw": "$189,000–330,000",
+      "evidence": "structured data baseSalary: {\"@type\":\"MonetaryAmount\",\"currency\":\"USD\",\"value\":{\"@type\":\"QuantitativeValue\",\"minValue\":189000,\"maxValue\":330000,\"unitText\":\"YEAR\"}}",
+      "source": "json-ld baseSalary"
+    },
+    "apply": {
+      "found": true,
+      "evidence": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": "2025-07-31T21:50:51.242+00:00",
+      "updatedAt": null,
+      "workplaceType": "Hybrid",
+      "commitment": null,
+      "location": "New York, NY (HQ)"
+    },
+    "notes": [],
+    "enrichment": {
+      "reachable": true,
+      "exists": true,
+      "firstPublished": "2025-07-31T21:50:51.242+00:00",
+      "updatedAt": null,
+      "title": "Software Engineer, iOS",
+      "company": "ramp",
+      "location": "New York, NY (HQ)",
+      "workplaceType": "Hybrid",
+      "isListed": true,
+      "source": "ashby job board API"
+    },
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

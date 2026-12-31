@@ -1,0 +1,133 @@
+{
+  "url": "https://boards.greenhouse.io/stripe/jobs/8333074",
+  "finalUrl": "https://stripe.com/careers/listing/master-s-machine-learning-engineer-intern/8333074?gh_jid=8333074",
+  "checkedAt": "2026-12-31T10:22:52.016Z",
+  "engine": "1.0.0",
+  "platform": "greenhouse",
+  "verdict": "APPLY",
+  "headline": "Live and open — 61 days old, $130,000–169,000 / year stated, still accepting applications.",
+  "score": 100,
+  "flags": [],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 445ms, 4 redirect(s)"
+    },
+    {
+      "name": "Still accepting",
+      "status": "pass",
+      "detail": "the board still serves this posting (greenhouse board API)"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "greenhouse board API first_published 2026-10-30T12:19:26-04:00"
+    },
+    {
+      "name": "Pay stated",
+      "status": "pass",
+      "detail": "$130,000–169,000 / year (json-ld baseSalary)"
+    },
+    {
+      "name": "Apply route",
+      "status": "pass",
+      "detail": "page contains an /apply link"
+    }
+  ],
+  "facts": {
+    "url": "https://boards.greenhouse.io/stripe/jobs/8333074",
+    "finalUrl": "https://stripe.com/careers/listing/master-s-machine-learning-engineer-intern/8333074?gh_jid=8333074",
+    "platform": "greenhouse",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:52.016Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://stripe.com/careers/listing/master-s-machine-learning-engineer-intern/8333074?gh_jid=8333074",
+      "requestedUrl": "https://boards.greenhouse.io/stripe/jobs/8333074",
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://boards.greenhouse.io/stripe/jobs/8333074",
+          "to": "https://job-boards.greenhouse.io/stripe/jobs/8333074"
+        },
+        {
+          "status": 302,
+          "from": "https://job-boards.greenhouse.io/stripe/jobs/8333074",
+          "to": "https://stripe.com/jobs/search?gh_jid=8333074"
+        },
+        {
+          "status": 307,
+          "from": "https://stripe.com/jobs/search?gh_jid=8333074",
+          "to": "https://stripe.com/careers/search/redirect?gh_jid=8333074"
+        },
+        {
+          "status": 307,
+          "from": "https://stripe.com/careers/search/redirect?gh_jid=8333074",
+          "to": "https://stripe.com/careers/listing/master-s-machine-learning-engineer-intern/8333074?gh_jid=8333074"
+        }
+      ],
+      "ms": 445,
+      "bytes": 73268,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Master's Machine Learning Engineer, Intern",
+    "company": "Stripe",
+    "location": "San Francisco, New York City, Seattle",
+    "posted": {
+      "at": "2026-10-30T12:19:26-04:00",
+      "source": "greenhouse board API first_published 2026-10-30T12:19:26-04:00",
+      "kind": "board record",
+      "precise": true
+    },
+    "ageDays": 61,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "open",
+      "evidence": "the board still serves this posting (greenhouse board API)"
+    },
+    "pay": {
+      "kind": "amount",
+      "amount": "$130,000–169,000 / year",
+      "raw": "$130,000–169,000",
+      "evidence": "structured data baseSalary: {\"@type\":\"MonetaryAmount\",\"currency\":\"USD\",\"value\":{\"@type\":\"QuantitativeValue\",\"minValue\":130000,\"maxValue\":169000,\"unitText\":\"YEAR\"}}",
+      "source": "json-ld baseSalary"
+    },
+    "apply": {
+      "found": true,
+      "evidence": "page contains an /apply link"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": "2026-10-30T12:19:26-04:00",
+      "updatedAt": "2026-12-29T16:06:37-05:00",
+      "workplaceType": null,
+      "commitment": null,
+      "location": "San Francisco, New York City, Seattle"
+    },
+    "notes": [],
+    "enrichment": {
+      "reachable": true,
+      "exists": true,
+      "firstPublished": "2026-10-30T12:19:26-04:00",
+      "updatedAt": "2026-12-29T16:06:37-05:00",
+      "title": "Master's Machine Learning Engineer, Intern",
+      "company": "Stripe",
+      "location": "San Francisco, New York City, Seattle",
+      "source": "greenhouse board API"
+    },
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

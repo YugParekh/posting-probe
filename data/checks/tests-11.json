@@ -1,0 +1,123 @@
+{
+  "url": "https://wellfound.com/jobs/5464475-backend-engineer-go",
+  "finalUrl": "https://wellfound.com/jobs/5464475-backend-engineer-go",
+  "checkedAt": "2026-12-31T10:22:57.305Z",
+  "engine": "1.0.0",
+  "platform": "wellfound",
+  "verdict": "APPLY",
+  "headline": "Live and open — posted today, $120,000–160,000 / year stated, still accepting applications.",
+  "score": 100,
+  "flags": [
+    {
+      "code": "date_is_bumped",
+      "severity": "info",
+      "label": "Date may be a bump",
+      "detail": "this board refreshes the posted date when a listing is pushed back to the top"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 26ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "pass",
+      "detail": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "structured data datePosted 2026-12-31T03:04:02Z"
+    },
+    {
+      "name": "Pay stated",
+      "status": "pass",
+      "detail": "$120,000–160,000 / year (json-ld baseSalary)"
+    },
+    {
+      "name": "Apply route",
+      "status": "pass",
+      "detail": "structured data marks the posting as directly applyable (directApply: true)"
+    }
+  ],
+  "facts": {
+    "url": "https://wellfound.com/jobs/5464475-backend-engineer-go",
+    "finalUrl": "https://wellfound.com/jobs/5464475-backend-engineer-go",
+    "platform": "wellfound",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:57.305Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://wellfound.com/jobs/5464475-backend-engineer-go",
+      "requestedUrl": "https://wellfound.com/jobs/5464475-backend-engineer-go",
+      "redirects": [],
+      "ms": 26,
+      "bytes": 56007,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Backend Engineer (Go)",
+    "company": "Reach Resume",
+    "location": null,
+    "posted": {
+      "at": "2026-12-31T03:04:02.000Z",
+      "source": "structured data datePosted 2026-12-31T03:04:02Z",
+      "kind": "structured data",
+      "precise": true
+    },
+    "ageDays": 0,
+    "label": {
+      "raw": "Posted: today",
+      "days": 0,
+      "saturated": false
+    },
+    "deadline": null,
+    "accepting": {
+      "state": "open",
+      "evidence": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    "pay": {
+      "kind": "amount",
+      "amount": "$120,000–160,000 / year",
+      "raw": "$120,000–160,000",
+      "evidence": "structured data baseSalary: {\"@type\":\"MonetaryAmount\",\"currency\":\"USD\",\"value\":{\"@type\":\"QuantitativeValue\",\"unitText\":\"YEAR\",\"minValue\":120000,\"maxValue\":160000}}",
+      "source": "json-ld baseSalary"
+    },
+    "apply": {
+      "found": true,
+      "evidence": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [
+      "Wellfound rewrites the posted date when a role is bumped, so the date is \"last bumped\", not necessarily first posted."
+    ],
+    "enrichment": null,
+    "dateConflict": null,
+    "extraFlags": [
+      {
+        "code": "date_is_bumped",
+        "severity": "info",
+        "label": "Date may be a bump",
+        "detail": "this board refreshes the posted date when a listing is pushed back to the top"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "url": "https://www.naukri.com/job-listings-internship-full-stack-developer-ziplr-bhubaneswar-0-to-1-years-090719501965",
+  "finalUrl": "https://www.naukri.com/job-listings-internship-full-stack-developer-ziplr-bhubaneswar-0-to-1-years-090719501965",
+  "checkedAt": "2026-12-31T10:22:57.554Z",
+  "engine": "1.0.0",
+  "platform": "naukri",
+  "verdict": "CAUTION",
+  "headline": "Listed, but 2732 days old — posted 2019-07-09, over a year ago.",
+  "score": 54,
+  "flags": [
+    {
+      "code": "ancient",
+      "severity": "warning",
+      "label": "2732 days old",
+      "detail": "posted 2019-07-09, over a year ago"
+    },
+    {
+      "code": "label_capped",
+      "severity": "warning",
+      "label": "Date label hides the age",
+      "detail": "the page shows \"Posted: 3+ weeks ago\", a capped label, while the posting is actually 2732 days old"
+    },
+    {
+      "code": "unpaid",
+      "severity": "warning",
+      "label": "Unpaid",
+      "detail": "page header: \"Unpaid\""
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 0ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "unknown",
+      "detail": "no closed banner and no apply control found"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "job id 090719501965 encodes 2019-07-09"
+    },
+    {
+      "name": "Pay stated",
+      "status": "fail",
+      "detail": "page header: \"Unpaid\""
+    },
+    {
+      "name": "Apply route",
+      "status": "warn",
+      "detail": "no apply control found in the page"
+    }
+  ],
+  "facts": {
+    "url": "https://www.naukri.com/job-listings-internship-full-stack-developer-ziplr-bhubaneswar-0-to-1-years-090719501965",
+    "finalUrl": "https://www.naukri.com/job-listings-internship-full-stack-developer-ziplr-bhubaneswar-0-to-1-years-090719501965",
+    "platform": "naukri",
+    "captured": true,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:57.554Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://www.naukri.com/job-listings-internship-full-stack-developer-ziplr-bhubaneswar-0-to-1-years-090719501965",
+      "requestedUrl": "https://www.naukri.com/job-listings-internship-full-stack-developer-ziplr-bhubaneswar-0-to-1-years-090719501965",
+      "redirects": [],
+      "ms": 0,
+      "bytes": 5035,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": null,
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": "2019-07-09T00:00:00.000Z",
+      "source": "job id 090719501965 encodes 2019-07-09",
+      "kind": "url id",
+      "precise": true
+    },
+    "ageDays": 2732,
+    "label": {
+      "raw": "Posted: 3+ weeks ago",
+      "days": 21,
+      "saturated": true
+    },
+    "deadline": null,
+    "accepting": {
+      "state": "unknown",
+      "evidence": "no closed banner and no apply control found"
+    },
+    "pay": {
+      "kind": "unpaid",
+      "amount": null,
+      "raw": "Unpaid",
+      "evidence": "page header: \"Unpaid\"",
+      "source": "page header"
+    },
+    "apply": {
+      "found": false,
+      "evidence": "no apply control found in the page"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": 1,
+      "openings": null,
+      "badge": null,
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [
+      "Naukri aggregates many postings from company sites, so the board date can inherit the source page."
+    ],
+    "enrichment": null,
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

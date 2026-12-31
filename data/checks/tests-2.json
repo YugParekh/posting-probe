@@ -1,0 +1,112 @@
+{
+  "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-greylearn1797248201",
+  "finalUrl": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-greylearn1797248201",
+  "checkedAt": "2026-12-31T10:22:50.150Z",
+  "engine": "1.0.0",
+  "platform": "internshala",
+  "verdict": "APPLY",
+  "headline": "Live and open — 16 days old, ₹5,000–8,000/month stated, still accepting applications.",
+  "score": 100,
+  "flags": [],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 489ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "pass",
+      "detail": "page contains an Apply button"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "posting id 1797248201 encodes 2026-12-14"
+    },
+    {
+      "name": "Pay stated",
+      "status": "pass",
+      "detail": "₹5,000–8,000/month (page pay block)"
+    },
+    {
+      "name": "Apply route",
+      "status": "pass",
+      "detail": "page contains an Apply button"
+    }
+  ],
+  "facts": {
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-greylearn1797248201",
+    "finalUrl": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-greylearn1797248201",
+    "platform": "internshala",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:50.150Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-greylearn1797248201",
+      "requestedUrl": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-greylearn1797248201",
+      "redirects": [],
+      "ms": 489,
+      "bytes": 190975,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Human Resources (HR) Internship at GreyLearn",
+    "company": null,
+    "location": null,
+    "posted": {
+      "at": "2026-12-14T11:36:41.000Z",
+      "source": "posting id 1797248201 encodes 2026-12-14",
+      "kind": "url id",
+      "precise": true
+    },
+    "ageDays": 16,
+    "label": {
+      "raw": "Posted 2 weeks ago",
+      "days": 14,
+      "saturated": false
+    },
+    "deadline": {
+      "raw": "APPLY BY 13 Jan' 27",
+      "date": "2027-01-13",
+      "passed": false,
+      "daysPast": 0
+    },
+    "accepting": {
+      "state": "open",
+      "evidence": "page contains an Apply button"
+    },
+    "pay": {
+      "kind": "amount",
+      "amount": "₹5,000–8,000/month",
+      "raw": "₹5,000–8,000/month",
+      "evidence": "pay block: \"Stipend | ₹ 5,000 - 8,000 /month | APPLY BY\"",
+      "source": "page pay block"
+    },
+    "apply": {
+      "found": true,
+      "evidence": "page contains an Apply button"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": 89,
+      "openings": 8,
+      "badge": "Actively hiring",
+      "firstPublished": null,
+      "updatedAt": null,
+      "workplaceType": null,
+      "commitment": null,
+      "location": null
+    },
+    "notes": [],
+    "enrichment": null,
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}

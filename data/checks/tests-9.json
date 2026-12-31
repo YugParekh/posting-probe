@@ -1,0 +1,127 @@
+{
+  "url": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+  "finalUrl": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+  "checkedAt": "2026-12-31T10:22:56.541Z",
+  "engine": "1.0.0",
+  "platform": "ashby",
+  "verdict": "CAUTION",
+  "headline": "Live, but 2074 days old — posted 2021-04-27, over a year ago.",
+  "score": 66,
+  "flags": [
+    {
+      "code": "ancient",
+      "severity": "warning",
+      "label": "2074 days old",
+      "detail": "posted 2021-04-27, over a year ago"
+    },
+    {
+      "code": "no_pay",
+      "severity": "warning",
+      "label": "No pay stated",
+      "detail": "nothing on the page states a stipend or salary"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Link resolves",
+      "status": "pass",
+      "detail": "HTTP 200 in 448ms"
+    },
+    {
+      "name": "Still accepting",
+      "status": "pass",
+      "detail": "the board still serves this posting (ashby job board API)"
+    },
+    {
+      "name": "Posting date",
+      "status": "pass",
+      "detail": "structured data datePosted 2021-04-27"
+    },
+    {
+      "name": "Pay stated",
+      "status": "warn",
+      "detail": "no pay information found"
+    },
+    {
+      "name": "Apply route",
+      "status": "pass",
+      "detail": "structured data marks the posting as directly applyable (directApply: true)"
+    }
+  ],
+  "facts": {
+    "url": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+    "finalUrl": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+    "platform": "ashby",
+    "captured": false,
+    "isListingPage": false,
+    "now": "2026-12-31T10:22:56.541Z",
+    "http": {
+      "ok": true,
+      "status": 200,
+      "finalUrl": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+      "requestedUrl": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+      "redirects": [],
+      "ms": 448,
+      "bytes": 48568,
+      "error": null,
+      "blocked": false,
+      "blockReason": null,
+      "unreadable": false,
+      "unreadableReason": null,
+      "idLost": false
+    },
+    "title": "Senior / Staff Fullstack Engineer",
+    "company": "Linear",
+    "location": "Europe",
+    "posted": {
+      "at": "2021-04-27T00:00:00.000Z",
+      "source": "structured data datePosted 2021-04-27",
+      "kind": "structured data",
+      "precise": true
+    },
+    "ageDays": 2074,
+    "label": null,
+    "deadline": null,
+    "accepting": {
+      "state": "open",
+      "evidence": "the board still serves this posting (ashby job board API)"
+    },
+    "pay": {
+      "kind": "none",
+      "amount": null,
+      "raw": null,
+      "evidence": null,
+      "source": null
+    },
+    "apply": {
+      "found": true,
+      "evidence": "structured data marks the posting as directly applyable (directApply: true)"
+    },
+    "contacts": [],
+    "extras": {
+      "applicants": null,
+      "openings": null,
+      "badge": null,
+      "firstPublished": "2021-04-27T20:13:45.158+00:00",
+      "updatedAt": null,
+      "workplaceType": "Remote",
+      "commitment": null,
+      "location": "Europe"
+    },
+    "notes": [],
+    "enrichment": {
+      "reachable": true,
+      "exists": true,
+      "firstPublished": "2021-04-27T20:13:45.158+00:00",
+      "updatedAt": null,
+      "title": "Senior / Staff Fullstack Engineer",
+      "company": "linear",
+      "location": "Europe",
+      "workplaceType": "Remote",
+      "isListed": true,
+      "source": "ashby job board API"
+    },
+    "dateConflict": null,
+    "extraFlags": []
+  }
+}
